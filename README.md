@@ -11,4 +11,12 @@ Uma aplicação simples de lista de tarefas com armazenamento local (`localStora
 
 ## Como usar
 
-1. Clone este repositório:
+
+2. Abra o arquivo `index.html` no navegador ou utilize um servidor local após clonar o repositório.
+
+## Tecnologias
+
+- HTML
+- CSS
+- JavaScript (localStorage)
+

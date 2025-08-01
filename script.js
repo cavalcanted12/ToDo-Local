@@ -23,10 +23,14 @@ function loadTasks() {
 
   tasks.forEach((task, index) => {
     const li = document.createElement('li');
-    li.innerHTML = `
-      ${task}
-      <button onclick="deleteTask(${index})">Excluir</button>
-    `;
+    li.textContent = task;
+    const deleteBtn = document.createElement('button');
+    deleteBtn.textContent = 'Excluir';
+    deleteBtn.addEventListener('click', function() {
+      deleteTask(index);
+    });
+    li.appendChild(deleteBtn);
+    taskList.appendChild(li);
     taskList.appendChild(li);
   });
 }
